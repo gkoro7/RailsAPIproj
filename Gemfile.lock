@@ -109,11 +109,11 @@ GEM
     erubi (1.13.1)
     et-orbi (1.4.0)
       tzinfo
-    factory_bot (4.11.1)
-      activesupport (>= 3.0.0)
-    factory_bot_rails (4.11.1)
-      factory_bot (~> 4.11.1)
-      railties (>= 3.0.0)
+    factory_bot (6.5.6)
+      activesupport (>= 6.1.0)
+    factory_bot_rails (6.5.1)
+      factory_bot (~> 6.5)
+      railties (>= 6.1.0)
     faker (3.6.0)
       i18n (>= 1.8.11, < 2)
     ffi (1.17.3-x64-mingw-ucrt)
@@ -356,7 +356,7 @@ DEPENDENCIES
   bundler-audit
   database_cleaner
   debug
-  factory_bot_rails (~> 4.0)
+  factory_bot_rails (~> 6.5)
   faker
   image_processing (~> 1.2)
   kamal
